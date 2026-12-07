@@ -8,6 +8,7 @@
 	"version": "v1.0.0",
 	"developer": "Scoobert",
 	"description": "Deafens you on Discord once you pass a chosen percentage.",
+	"icon": "dracula.svg",
 	"settings": {
 		"enabled": {
 			"name": "Enabled",

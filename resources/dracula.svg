@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Dracula">
+  <defs>
+    <linearGradient id="cape" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#bd1e52"/>
+      <stop offset="1" stop-color="#4b102d"/>
+    </linearGradient>
+    <linearGradient id="skin" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#fff1dc"/>
+      <stop offset="1" stop-color="#d9a987"/>
+    </linearGradient>
+  </defs>
+  <circle cx="64" cy="64" r="62" fill="#211b2b" stroke="#f8f8f2" stroke-width="4"/>
+  <path d="M17 112 Q25 75 40 77 L50 88 L64 75 L78 88 L88 77 Q105 77 112 112 Q88 100 64 115 Q40 100 17 112Z" fill="url(#cape)" stroke="#111018" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M38 43 Q31 17 49 24 L64 34 L79 24 Q97 17 90 43 L84 72 Q64 91 44 72Z" fill="url(#skin)" stroke="#17141d" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M34 45 Q31 14 49 18 L64 29 L79 18 Q97 14 94 45 L83 37 L77 45 L64 35 L51 45 L45 37Z" fill="#17141d" stroke="#09080d" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M47 54 L58 54 M70 54 L81 54" stroke="#17141d" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="53" cy="55" r="2.5" fill="#bd1e52"/><circle cx="75" cy="55" r="2.5" fill="#bd1e52"/>
+  <path d="M54 68 Q64 74 75 67 Q68 83 58 76Z" fill="#5b142d" stroke="#17141d" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M59 76 L62 83 L65 76" fill="#fff" stroke="#17141d" stroke-width="1.5"/>
+  <path d="M24 91 L40 84 L48 94 L37 108Z M104 91 L88 84 L80 94 L91 108Z" fill="#f8f8f2" stroke="#17141d" stroke-width="3" stroke-linejoin="round"/>
+</svg>

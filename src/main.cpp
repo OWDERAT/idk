@@ -230,17 +230,24 @@ public:
     }
 };
 
-// Adds the button to the pause menu (left column, next to the other mods).
+// Adds a compact Dracula-themed button to the pause menu.
 class $modify(ScoobertPauseLayer, PauseLayer) {
     void customSetup() {
         PauseLayer::customSetup();
 
-        auto top = CCLabelBMFont::create("AD", "bigFont.fnt");
-        auto sprite = CircleButtonSprite::create(top, CircleBaseColor::Green, CircleBaseSize::Medium);
+        auto dracula = CCSprite::create("dracula.svg");
+        if (!dracula) {
+            // Fallback for game builds that do not load SVG sprites directly.
+            dracula = CCLabelBMFont::create("D", "bigFont.fnt");
+            dracula->setColor({255, 75, 105});
+        }
+        auto sprite = CircleButtonSprite::create(dracula, CircleBaseColor::Purple, CircleBaseSize::Medium);
         auto button = CCMenuItemSpriteExtra::create(
             sprite, this, menu_selector(ScoobertPauseLayer::onScoobertDeafen)
         );
         button->setID("autodeafen-button"_spr);
+        // Leave breathing room around adjacent pause-menu buttons.
+        button->setScale(0.78f);
 
         if (auto menu = this->getChildByID("left-button-menu")) {
             menu->addChild(button);
@@ -314,4 +321,3 @@ $on_game(Exiting) {
     s_deafened = false;
     tapNow(s_keys);
 }
-
