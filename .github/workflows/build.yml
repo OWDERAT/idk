@@ -1,0 +1,14 @@
+name: Build
+on: [workflow_dispatch, push]
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: geode-sdk/build-geode-mod@main
+        with:
+          combine: false
+      - uses: actions/upload-artifact@v4
+        with:
+          name: scoobert-autodeafen
+          path: build/*.geode
