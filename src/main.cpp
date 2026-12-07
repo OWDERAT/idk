@@ -235,13 +235,15 @@ class $modify(ScoobertPauseLayer, PauseLayer) {
     void customSetup() {
         PauseLayer::customSetup();
 
-        auto dracula = CCSprite::create("dracula.svg");
+        CCSprite* dracula = CCSprite::create("dracula.svg");
         if (!dracula) {
             // Fallback for game builds that do not load SVG sprites directly.
-            dracula = CCLabelBMFont::create("D", "bigFont.fnt");
-            dracula->setColor({255, 75, 105});
+            dracula = CCSprite::create();
+            auto label = CCLabelBMFont::create("D", "bigFont.fnt");
+            label->setColor({255, 75, 105});
+            dracula->addChild(label);
         }
-        auto sprite = CircleButtonSprite::create(dracula, CircleBaseColor::Purple, CircleBaseSize::Medium);
+        auto sprite = CircleButtonSprite::create(dracula, CircleBaseColor::Green, CircleBaseSize::Medium);
         auto button = CCMenuItemSpriteExtra::create(
             sprite, this, menu_selector(ScoobertPauseLayer::onScoobertDeafen)
         );
