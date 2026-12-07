@@ -248,11 +248,11 @@ class $modify(ScoobertPauseLayer, PauseLayer) {
         } else {
             // layout ids missing: make our own menu on the left edge
             auto winSize = CCDirector::get()->getWinSize();
-            auto menu = CCMenu::create();
-            menu->setPosition({30.f, winSize.height / 2.f});
+            auto fallbackMenu = CCMenu::create();
+            fallbackMenu->setPosition({30.f, winSize.height / 2.f});
             button->setPosition({0.f, 0.f});
-            menu->addChild(button);
-            this->addChild(menu);
+            fallbackMenu->addChild(button);
+            this->addChild(fallbackMenu);
         }
     }
 
@@ -314,3 +314,4 @@ $on_game(Exiting) {
     s_deafened = false;
     tapNow(s_keys);
 }
+
