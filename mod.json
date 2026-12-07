@@ -1,0 +1,47 @@
+{
+	"geode": "6.0.0-beta.1",
+	"gd": {
+		"win": "2.2091"
+	},
+	"id": "scoobert.autodeafen",
+	"name": "Scoobert AutoDeafen",
+	"version": "v1.0.0",
+	"developer": "Scoobert",
+	"description": "Deafens you on Discord once you pass a chosen percentage.",
+	"settings": {
+		"enabled": {
+			"name": "Enabled",
+			"type": "bool",
+			"default": true
+		},
+		"percentage": {
+			"name": "Deafen At (%)",
+			"type": "float",
+			"default": 70,
+			"min": 1,
+			"max": 99,
+			"control": { "input": true, "slider": true }
+		},
+		"deafen-key": {
+			"name": "Discord Deafen Key",
+			"type": "keybind",
+			"default": "Ctrl+Shift+F8",
+			"description": "Must be the same as the <cy>Toggle Deafen</c> keybind in Discord."
+		},
+		"practice": {
+			"name": "Deafen In Practice Mode",
+			"type": "bool",
+			"default": false
+		},
+		"startpos": {
+			"name": "Deafen From Start Positions",
+			"type": "bool",
+			"default": false
+		},
+		"undeafen-on-pause": {
+			"name": "Undeafen While Paused",
+			"type": "bool",
+			"default": true
+		}
+	}
+}
